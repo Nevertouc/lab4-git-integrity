@@ -34,3 +34,4 @@ git log --show-signature
 
 Корисне посилання: [Pro Git українською](https://git-scm.com/book/uk/v2)
 # lab4-git-integrity
+Перевірка цілісності: git fsck --full
